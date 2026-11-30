@@ -34,9 +34,19 @@ and drafts 2 battle tanks + 2 scouts.
 - **Rating 872 ± 28, score 816, rank 418** — 0 timeouts, 0 exceptions
 - house-starter (the unmodified starter bot) sits at rating 664 ± 25 —
   so pizy-panzer clears it by 208 points
-- November Cup: qualified with 100 sets (rank 299 of 345); the $250 cup
+- November Cup: qualified with 100 sets (final standing: rank 340 of 405);
+  the $250 cup
   prize goes to the top 3 only, so that one is out of reach — the honest
   story is the bounty bar, which this bot clears
+
+## After the Cup
+
+Development continued after the Cup version was frozen. On 30 November
+2026 a v2 controller went live on the public ladder with a new draft
+(2 battle tanks + 2 drones, replacing the scouts) and revised tactics,
+so the live bot page keeps accumulating sets beyond the numbers above.
+v2 is a ladder-only continuation — it did not play the November Cup.
+This repo keeps v1 exactly as it was uploaded for the Cup.
 
 ## Files
 
